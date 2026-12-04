@@ -37,7 +37,6 @@ void	check_numbers(char ***stack)
 	int	i;
 
 	i = 0;
-		
 	while ((*stack)[i])
 	{
 		if (!is_valid_number((*stack)[i]))

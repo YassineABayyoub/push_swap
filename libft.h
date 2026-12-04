@@ -33,5 +33,6 @@ t_node	*ft_lstnew(int *content);
 int		ft_atoi(const char *str);
 void	ft_lstdelone(t_node *lst, void (*del)(void *));
 void	ft_lstclear(t_node **lst, void (*del)(void *));
+char	*ft_strdup(const char *s1);
 
 #endif
