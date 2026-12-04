@@ -22,8 +22,8 @@ int		check_numbers(char **numbers);
 
 char	**read_multi_args(char **av, int index);
 
-t_node	*stack_init(int ac, char **av);
-t_node	*build_stack(char **numbers);
+t_stack	*stack_init(int ac, char **av);
+t_stack	*build_stack(char **numbers);
 
 void	free_stack(char **stack);
 void	del(void *content);

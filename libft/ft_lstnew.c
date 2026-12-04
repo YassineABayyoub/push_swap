@@ -12,11 +12,11 @@
 
 #include "../includes/libft.h"
 
-t_node	*ft_lstnew(int value)
+t_stack	*ft_lstnew(int value)
 {
-	t_node	*node;
+	t_stack	*node;
 
-	node = malloc(sizeof(t_node));
+	node = malloc(sizeof(t_stack));
 	if (!node)
 		return (NULL);
 	node->value = value;

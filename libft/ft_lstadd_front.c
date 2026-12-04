@@ -12,7 +12,7 @@
 
 #include "../includes/libft.h"
 
-void	ft_lstadd_front(t_node **lst, t_node *n)
+void	ft_lstadd_front(t_stack **lst, t_stack *n)
 {
 	if (!lst || !n)
 		return ;

@@ -14,12 +14,12 @@
 
 int	main(int ac, char **av)
 {
-	t_node	*a;
+	t_stack	*stack_a;
 
 	if (ac == 1)
 		return (0);
-	a = stack_init(ac, av);
-	ft_lstclear(&a);
+	stack_a = stack_init(ac, av);
+	ft_lstclear(&stack_a);
 	return (0);
 }
 

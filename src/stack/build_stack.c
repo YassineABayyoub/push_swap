@@ -13,12 +13,12 @@
 #include "../../includes/push_swap.h"
 
 
-t_node	*build_stack(char **numbers)
+t_stack	*build_stack(char **numbers)
 {
 	int		i;
-	t_node	*lst;
-	t_node	*new;
-	t_node	*last;
+	t_stack	*lst;
+	t_stack	*new;
+	t_stack	*last;
 
 	i = 0;
 	lst = NULL;

@@ -12,9 +12,9 @@
 
 #include "../includes/libft.h"
 
-void	ft_lstclear(t_node **lst)
+void	ft_lstclear(t_stack **lst)
 {
-	t_node	*temp;
+	t_stack	*temp;
 
 	if (!lst)
 		return ;

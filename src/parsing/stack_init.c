@@ -13,7 +13,7 @@
 #include "../../includes/push_swap.h"
 
 
-t_node	*stack_init(int ac, char **av)
+t_stack	*stack_init(int ac, char **av)
 {
 	int		option;
 	char	**numbers;

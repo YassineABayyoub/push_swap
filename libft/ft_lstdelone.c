@@ -12,7 +12,7 @@
 
 #include "../includes/libft.h"
 
-void	ft_lstdelone(t_node *lst)
+void	ft_lstdelone(t_stack *lst)
 {
 	if (!lst)
 		return ;
