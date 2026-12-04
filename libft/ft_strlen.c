@@ -5,11 +5,10 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: yabouayy <yabouayy@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                + +#+#+#+#+#+ +#+           */
-/*   Created: 2026/12/02 16:20:24 by yabouayy          #+#    #+#             */
-/*   Updated: 2026/12/02 16:26:18 by yabouayy         ###   ########.fr       */
+/*   Created: 2026/10/17 05:21:06 by yabouayy          #+#    #+#             */
+/*   Updated: 2026/11/08 13:41:48 by yabouayy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "../libft.h"
 
 size_t	ft_strlen(const char *str)

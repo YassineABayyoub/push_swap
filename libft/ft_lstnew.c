@@ -12,15 +12,14 @@
 
 #include "../libft.h"
 
-t_list	*ft_lstnew(int content, int index)
+t_node	*ft_lstnew(int *content)
 {
-	t_list	*node;
+	t_node	*new_node;
 
-	node = malloc(sizeof(t_list));
-	if (!node)
+	new_node = malloc(sizeof(t_node));
+	if (!new_node)
 		return (NULL);
-	node->value = content;
-	node->index = index;
-	node->next = NULL;
-	return (node);
+	new_node->content = content;
+	new_node->next = NULL;
+	return (new_node);
 }

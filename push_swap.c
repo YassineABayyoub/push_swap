@@ -5,26 +5,20 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: yabouayy <yabouayy@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                + +#+#+#+#+#+ +#+           */
-/*   Created: 2026/12/02 15:24:36 by yabouayy          #+#    #+#             */
-/*   Updated: 2026/12/02 15:24:36 by yabouayy         ###   ########.fr       */
+/*   Created: 2026/12/04 05:22:06 by yabouayy          #+#    #+#             */
+/*   Updated: 2026/12/04 05:22:06 by yabouayy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 #include "libft.h"
-#include <stdio.h>
 
 int	main(int ac, char **av)
 {
-	t_list	*a;
-	t_list	*b;
+	t_node	*a;
 
-	a = buffer(ac, av);
-	while(a)
-	{
-		printf("index: %d |", a->index);
-		printf("value: %d\n", a->value);
-		a = a->next;
-	}
-	return (0);
+	if (ac == 1)
+		return (0);
+	a = build_stack(ac, av);
+	ft_lstclear(&a, del);
 }

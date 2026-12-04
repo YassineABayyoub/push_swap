@@ -1,21 +1,31 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_putendl_fd.c                                    :+:      :+:    :+:   */
+/*   manage_memory.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: yabouayy <yabouayy@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                + +#+#+#+#+#+ +#+           */
-/*   Created: 2026/10/25 15:45:13 by yabouayy          #+#    #+#             */
-/*   Updated: 2026/11/08 13:41:36 by yabouayy         ###   ########.fr       */
+/*   Created: 2026/12/04 06:58:31 by yabouayy          #+#    #+#             */
+/*   Updated: 2026/12/04 06:58:31 by yabouayy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../libft.h"
+#include "push_swap.h"
 
-void	ft_putendl_fd(char *s, int fd)
+void	free_stack(char **stack)
 {
-	if (!s || fd < 0)
-		return ;
-	ft_putstr_fd(s, fd);
-	write(fd, "\n", 1);
+	int	i;
+
+	i = 0;
+	while (stack[i])
+	{
+		free(stack[i]);
+		i++;
+	}
+	free(stack);
+}
+
+void	del(void *content)
+{
+	free(content);
 }
