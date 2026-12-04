@@ -1,31 +1,30 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   manage_memory.c                                    :+:      :+:    :+:   */
+/*   check_args.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: yabouayy <yabouayy@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                + +#+#+#+#+#+ +#+           */
-/*   Created: 2026/12/04 06:58:31 by yabouayy          #+#    #+#             */
-/*   Updated: 2026/12/04 06:58:31 by yabouayy         ###   ########.fr       */
+/*   Created: 2026/12/04 12:24:43 by yabouayy          #+#    #+#             */
+/*   Updated: 2026/12/04 12:24:43 by yabouayy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../../includes/push_swap.h"
 
-void	free_stack(char **stack)
+
+int	check_option(char *str, int *index)
 {
-	int	i;
-
-	i = 0;
-	while (stack[i])
-	{
-		free(stack[i]);
-		i++;
-	}
-	free(stack);
+	if (!str)
+		return (0);
+	if (ft_strcmp(str, "--simple"))
+		return ((*index)++, 1);
+	else if (ft_strcmp(str, "--medium"))
+		return ((*index)++, 2);
+	else if (ft_strcmp(str, "--complex"))
+		return ((*index)++, 3);
+	else if (ft_strcmp(str, "--adaptive"))
+		return ((*index)++, 4);
+	return (0);
 }
 
-void	del(void *content)
-{
-	free(content);
-}

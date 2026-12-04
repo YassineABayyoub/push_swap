@@ -10,16 +10,17 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../libft.h"
+#include "../includes/libft.h"
 
-t_node	*ft_lstnew(int *content)
+t_node	*ft_lstnew(int value)
 {
-	t_node	*new_node;
+	t_node	*node;
 
-	new_node = malloc(sizeof(t_node));
-	if (!new_node)
+	node = malloc(sizeof(t_node));
+	if (!node)
 		return (NULL);
-	new_node->content = content;
-	new_node->next = NULL;
-	return (new_node);
+	node->value = value;
+	node->index = -1;
+	node->next = NULL;
+	return (node);
 }

@@ -1,23 +1,33 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   push_swap.h                                        :+:      :+:    :+:   */
+/*   stack_utils.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: yabouayy <yabouayy@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                + +#+#+#+#+#+ +#+           */
-/*   Created: 2026/12/04 05:23:14 by yabouayy          #+#    #+#             */
-/*   Updated: 2026/12/04 05:23:14 by yabouayy         ###   ########.fr       */
+/*   Created: 2026/12/04 06:58:31 by yabouayy          #+#    #+#             */
+/*   Updated: 2026/12/04 12:42:45 by yabouayy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef PUSH_SWAP_H
-# define PUSH_SWAP_H
+#include "../../includes/push_swap.h"
 
-# include "libft.h"
+void	free_stack(char **stack)
+{
+	int	i;
 
-t_node	*build_stack(int ac, char **av);
-void	free_stack(char **stack);
-void	del(void *content);
-void	check_numbers(char ***stack);
+	if (!stack)
+		return ;
+	i = 0;
+	while (stack[i])
+	{
+		free(stack[i]);
+		i++;
+	}
+	free(stack);
+}
 
-#endif
+void	del(void *content)
+{
+	free(content);
+}

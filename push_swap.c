@@ -10,8 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
-#include "libft.h"
+#include "includes/push_swap.h"
 
 int	main(int ac, char **av)
 {
@@ -19,6 +18,8 @@ int	main(int ac, char **av)
 
 	if (ac == 1)
 		return (0);
-	a = build_stack(ac, av);
-	ft_lstclear(&a, del);
+	a = stack_init(ac, av);
+	ft_lstclear(&a);
+	return (0);
 }
+

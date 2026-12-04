@@ -9,7 +9,7 @@
 /*   Updated: 2026/11/08 13:41:48 by yabouayy         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "../libft.h"
+#include "../includes/libft.h"
 
 size_t	ft_strlen(const char *str)
 {
